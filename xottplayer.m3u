@@ -4,7 +4,6 @@
 http://45.171.64.30:2000/play/a04p/index.m3u8
 
 #EXTINF:-1 tvg-id="Azteca Uno HD (X1)" tvg-logo="https://i.imgur.com/rRxgBtI.png" group-title="Verch" group-title="General",Azteca Uno HD (X1)
-https://mdstrm.com/live-stream-playlist/609b243156cca108312822a6.m3u8
 
 #EXTINF:-1 tvg-id="Azteca Uno-1HR HD (X1)" tvg-logo="https://i.imgur.com/rRxgBtI.png" group-title="Verch" group-title="General",Azteca Uno-1HR HD  (X1)
 https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
@@ -32,9 +31,6 @@ http://45.171.64.30:2000/play/a00g/index.m3u8
 
 #EXTINF:-1 tvg-id="Las Estrellas mx (X1)" tvg-logo="https://i.imgur.com/W4Eng9V.png" group-title="Verch" group-title="General",Las Estrellas mx (X1)
 https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
-
-#EXTINF:-1 tvg-id="Las Estrellas mx (Gua5)" tvg-logo="https://i.imgur.com/W4Eng9V.png" group-title="Verch" group-title="General",Las Estrellas mx (Gua5)
-http://45.228.234.30:16000/play/a036/index.m3u8
 
 #EXTINF:-1 tvg-id="Las Estrellas (Gua1)" tvg-logo="https://i.imgur.com/W4Eng9V.png" group-title="Verch" group-title="General",Las Estrellas (Gua1)
 http://200.115.120.1:8000/play/ca014/index.m3u8
@@ -105,10 +101,6 @@ http://154.12.107.98:8000/play/a0cr
 http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
 
 #EXTINF:-1 tvg-id="NBC Universo HD (SalX)" tvg-logo="https://i.imgur.com/Yp1J5xd.png" group-title="Verch" group-title="General",NBC Universo HD (SalX)
-
-
-#EXTINF:-1 tvg-id="Telemundo 51 HD (HonX1)" tvg-logo="https://i.imgur.com/GSfz9u2.png" group-title="Verch" group-title="General",Telemundo 51 HD (HonX1)
-
 
 #EXTINF:-1 tvg-id="Telemundo PR HD (Usa)" tvg-logo="https://i.imgur.com/GSfz9u2.png" group-title="Verch" group-title="General",Telemundo PR HD (Usa)
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
@@ -625,9 +617,6 @@ http://45.228.234.30:16000/play/a01p/index.m3u8
 #EXTINF:-1 tvg-id="Sony Channel HD (1) (Per1)" tvg-logo="https://i.imgur.com/Iqo5DgT.png" group-title="Verch" group-title="Entretenimiento",Sony Channel HD (1) (Per1)
 http://181.66.249.246:8000/play/a0fx/index.m3u8
 
-#EXTINF:-1 tvg-id="Sony Movies HD (Per1)" tvg-logo="https://i.imgur.com/nHLTYpL.png" group-title="Verch" group-title="Pelis",Sony Movies HD (Per1)
-http://181.66.249.246:8000/play/a0dj/index.m3u8
-
 #EXTINF:-1 tvg-id="Star Channel (Hon4)" tvg-logo="https://i.imgur.com/FU7WKut.jpg" group-title="Verch" group-title="Entretenimiento",Star Channel (Hon4)
 http://154.12.107.98:8000/play/a07j
 
@@ -649,8 +638,8 @@ http://190.151.80.242:9990/play/a0le/index.m3u8
 #EXTINF:-1 tvg-id="USA Network (2) (Col2)" tvg-logo="https://i.imgur.com/pVQe0o3.png" group-title="Verch" group-title="Entretenimiento",USA Network (2) (Col2)
 http://181.205.130.194:4000/play/a06v
 
-#EXTINF:-1 tvg-id="USA Network (2) (Col5)" tvg-logo="https://i.imgur.com/pVQe0o3.png" group-title="Verch" group-title="Entretenimiento",USA Network (2) (Col5)
-http://138.186.20.20:8000/play/a00k/index.m3u8
+#EXTINF:-1 tvg-id="USA Network (2) (Col7)" tvg-logo="https://i.imgur.com/pVQe0o3.png" group-title="Verch" group-title="Entretenimiento",USA Network (2) (Col7)
+http://191.97.15.251:8000/play/a00s/index.m3u8
 
 #EXTINF:-1 tvg-id="TLC (Mx1)" tvg-logo="https://i.imgur.com/byUF1k4.png" group-title="Verch" group-title="Entretenimiento",TLC (Mx1)
 http://45.171.64.30:2000/play/a03h/index.m3u8
@@ -694,20 +683,23 @@ http://45.171.64.30:2000/play/a00m/index.m3u8
 #EXTINF:-1 tvg-id="TNT Series (Hon4)" tvg-logo="https://i.imgur.com/5Ycjk4F.png" group-title="Verch" group-title="Entretenimiento",TNT Series (Hon4) 
 http://154.12.107.98:8000/play/a09l
 
-#EXTINF:-1 tvg-id="TNT Series (Gua1)" tvg-logo="https://i.imgur.com/5Ycjk4F.png" group-title="Verch" group-title="Entretenimiento",TNT Series (Gua1) 
+#EXTINF:-1 tvg-id="TNT Series (Gua1)" tvg-logo="https://i.imgur.com/5Ycjk4F.png" group-title="Verch" group-title="Entretenimiento",TNT Series (Gua1)
 http://200.115.120.1:8000/play/ca035/index.m3u8
 
-#EXTINF:-1 tvg-id="TNT Series (Gua9)" tvg-logo="https://i.imgur.com/5Ycjk4F.png" group-title="Verch" group-title="Entretenimiento",TNT Series (Gua9) 
+#EXTINF:-1 tvg-id="TNT Series (Gua9)" tvg-logo="https://i.imgur.com/5Ycjk4F.png" group-title="Verch" group-title="Entretenimiento",TNT Series (Gua9)
 http://200.57.28.141:8540/play/a01s
 
 #EXTINF:-1 tvg-id="TNT Series HD (Gua9)" tvg-logo="https://i.imgur.com/5Ycjk4F.png" group-title="Verch" group-title="Entretenimiento",TNT Series HD (Gua9)
 http://200.57.28.141:8540/play/a06a
 
-#EXTINF:-1 tvg-id="TNT Series HD (Hon4)" tvg-logo="https://i.imgur.com/5Ycjk4F.png" group-title="Verch" group-title="Entretenimiento",TNT Series HD (Hon4) 
+#EXTINF:-1 tvg-id="TNT Series HD (Hon4)" tvg-logo="https://i.imgur.com/5Ycjk4F.png" group-title="Verch" group-title="Entretenimiento",TNT Series HD (Hon4)
 http://154.12.107.98:8000/play/a0a3
 
-#EXTINF:-1 tvg-id="TNT Series HD (Col3)" tvg-logo="https://i.imgur.com/5Ycjk4F.png" group-title="Verch" group-title="Entretenimiento",TNT Series HD (Col3) 
+#EXTINF:-1 tvg-id="TNT Series HD (Col3)" tvg-logo="https://i.imgur.com/5Ycjk4F.png" group-title="Verch" group-title="Entretenimiento",TNT Series HD (Col3)
 http://181.78.8.199:8000/play/a098/index.m3u8
+
+#EXTINF:-1 tvg-id="TNT Series HD (Col7)" tvg-logo="https://i.imgur.com/5Ycjk4F.png" group-title="Verch" group-title="Entretenimiento",TNT Series HD (Col7)
+http://191.97.15.251:8000/play/a02a/index.m3u8
 
 #EXTINF:-1 tvg-id="Warner (Mx1)" tvg-logo="https://i.imgur.com/v281jDt.png" group-title="Verch" group-title="Entretenimiento",Warner (Mx1)
 http://45.171.64.30:2000/play/a01f/index.m3u8
@@ -798,8 +790,20 @@ http://200.115.120.1:8000/play/ca102/index.m3u8
 #EXTINF:-1 tvg-id="DHE HD (Hon4)" tvg-logo="https://i.imgur.com/aBpIsol.jpg" group-title="Verch" group-title="Pelis",DHE HD (Hon4)
 http://154.12.107.98:8000/play/a0cq
 
+#EXTINF:-1 tvg-id="RE Wind HD (Col6)" tvg-logo="https://i.imgur.com/nQhSG5R.jpeg" group-title="Verch" group-title="Pelis",RE Wind HD (Col6)
+http://64.76.53.91:9002/play/a006
+
 #EXTINF:-1 tvg-id="FMH Movies HD (Col3)" tvg-logo="https://i.imgur.com/kv1yhZH.png" group-title="Verch" group-title="Pelis",FMH Movies HD (Col3)
 http://181.78.8.199:8000/play/a06u/index.m3u8
+
+#EXTINF:-1 tvg-id="FMH Movies HD (Col6)" tvg-logo="https://i.imgur.com/kv1yhZH.png" group-title="Verch" group-title="Pelis",FMH Movies HD (Col6)
+http://64.76.53.91:9002/play/a008
+
+#EXTINF:-1 tvg-id="FMH Movies HD (Col6)" tvg-logo="https://i.imgur.com/kv1yhZH.png" group-title="Verch" group-title="Pelis",FMH Movies HD (Col6)
+http://64.76.53.91:9002/play/a001
+
+#EXTINF:-1 tvg-id="FMH Family HD (Col6)" tvg-logo="https://i.imgur.com/G8RoARX.png" group-title="Verch" group-title="Pelis",FMH Family HD (Col6)
+http://64.76.53.91:9002/play/a003
 
 #EXTINF:-1 tvg-id="Golden (Hon4)" tvg-logo="https://i.imgur.com/192d9Gl.png" group-title="Verch" group-title="Pelis",Golden (Hon4)
 http://154.12.107.98:8000/play/a093
@@ -839,6 +843,9 @@ http://200.115.96.61:9090/play/a0ic/index.m3u8
 
 #EXTINF:-1 tvg-id="MyTime movie" tvg-logo="https://i.imgur.com/b9cvzgC.png" group-title="Verch" group-title="Pelis",MyTime movie network Mexico (720p)
 https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Sony Movies HD (Per1)" tvg-logo="https://i.imgur.com/nHLTYpL.png" group-title="Verch" group-title="Pelis",Sony Movies HD (Per1)
+http://181.66.249.246:8000/play/a0dj/index.m3u8
 
 #EXTINF:-1 tvg-id="Space (Hon4)" tvg-logo="https://i.imgur.com/15K5toU.png" group-title="Verch" group-title="Pelis",Space (Hon4)
 http://154.12.107.98:8000/play/a09k
@@ -922,7 +929,7 @@ http://190.115.12.197:8000/play/a00h/index.m3u8
 + Pelis Premium +
 
 #EXTINF:-1 tvg-id="HBO (Col4)" tvg-logo="https://i.imgur.com/zAwhNyW.png" group-title="Verch" group-title="Pelis Premium",HBO (Col4)
-http://190.60.37.154:45000/play/a056/index.m3u8
+
 
 #EXTINF:-1 tvg-id="HBO HD (Gua10)" tvg-logo="https://i.imgur.com/zAwhNyW.png" group-title="Verch" group-title="Pelis Premium",HBO HD (Gua10)
 http://187.245.231.226:8000/play/a0mq/index.m3u8
@@ -933,8 +940,14 @@ http://190.14.10.19:16000/play/a040/index.m3u8
 #EXTINF:-1 tvg-id="HBO HD (Col2)" tvg-logo="https://i.imgur.com/zAwhNyW.png" group-title="Verch" group-title="Pelis Premium",HBO HD (Col2)
 http://181.205.130.194:4000/play/a0ez
 
+#EXTINF:-1 tvg-id="HBO HD (Col7)" tvg-logo="https://i.imgur.com/zAwhNyW.png" group-title="Verch" group-title="Pelis Premium",HBO HD (Col7)
+http://191.97.15.251:8000/play/a02b/index.m3u8
+
 #EXTINF:-1 tvg-id="HBO Plus (Col2)" tvg-logo="https://i.imgur.com/aQYFelj.png" group-title="Verch" group-title="Pelis Premium",HBO Plus (Col2)
 http://181.205.130.194:4000/play/a0dp
+
+#EXTINF:-1 tvg-id="HBO Plus (Col7)" tvg-logo="https://i.imgur.com/aQYFelj.png" group-title="Verch" group-title="Pelis Premium",HBO Plus (Col7)
+http://191.97.15.251:8000/play/a00w/index.m3u8
 
 #EXTINF:-1 tvg-id="HBO Plus HD (Gua10)" tvg-logo="https://i.imgur.com/aQYFelj.png" group-title="Verch" group-title="Pelis Premium",HBO Plus HD (Gua10)
 http://187.245.231.226:8000/play/a0ms/index.m3u8
@@ -946,7 +959,6 @@ http://190.14.10.19:16000/play/a042/index.m3u8
 http://181.205.130.194:4000/play/a0do
 
 #EXTINF:-1 tvg-id="HBO 2 (Col4)" tvg-logo="https://i.imgur.com/6Tc2QCT.png" group-title="Verch" group-title="Pelis Premium",HBO 2 (2)(Col4)
-http://190.60.37.154:45000/play/a052/index.m3u8
 
 #EXTINF:-1 tvg-id="HBO 2 HD (Gua10)" tvg-logo="https://i.imgur.com/6Tc2QCT.png" group-title="Verch" group-title="Pelis Premium",HBO 2 HD (Gua10)
 http://187.245.231.226:8000/play/a0qj/index.m3u8
@@ -961,7 +973,6 @@ http://190.14.10.19:16000/play/a041/index.m3u8
 http://181.205.130.194:4000/play/a0dr
 
 #EXTINF:-1 tvg-id="HBO Family (Col4)" tvg-logo="https://i.imgur.com/OUhwufO.png" group-title="Verch" group-title="Pelis Premium",HBO Family (Col4)
-http://190.60.37.154:45000/play/a055/index.m3u8
 
 #EXTINF:-1 tvg-id="HBO Family HD (Gua10)" tvg-logo="https://i.imgur.com/OUhwufO.png" group-title="Verch" group-title="Pelis Premium",HBO Family HD (Gua10)
 http://187.245.231.226:8000/play/a0mt/index.m3u8
@@ -969,11 +980,11 @@ http://187.245.231.226:8000/play/a0mt/index.m3u8
 #EXTINF:-1 tvg-id="HBO Family HD (Gua4)" tvg-logo="https://i.imgur.com/OUhwufO.png" group-title="Verch" group-title="Pelis Premium",HBO Family HD (Gua4)
 http://190.14.10.19:16000/play/a043/index.m3u8
 
+#EXTINF:-1 tvg-id="HBO Family HD (Col7)" tvg-logo="https://i.imgur.com/OUhwufO.png" group-title="Verch" group-title="Pelis Premium",HBO Family HD (Col7)
+http://191.97.15.251:8000/play/a02t/index.m3u8
+
 #EXTINF:-1 tvg-id="HBO Xtreme (Col2)" tvg-logo="https://i.imgur.com/91tDp6m.png" group-title="Verch" group-title="Pelis Premium",HBO Xtreme (Col2)
 http://181.205.130.194:4000/play/a0dq
-
-#EXTINF:-1 tvg-id="HBO Xtreme (Col4)" tvg-logo="https://i.imgur.com/91tDp6m.png" group-title="Verch" group-title="Pelis Premium",HBO Xtreme (Col4)
-http://190.60.37.154:45000/play/a054/index.m3u8
 
 #EXTINF:-1 tvg-id="HBO Xtreme HD (Gua10)" tvg-logo="https://i.imgur.com/91tDp6m.png" group-title="Verch" group-title="Pelis Premium",HBO Xtreme HD (Gua10)
 http://187.245.231.226:8000/play/a0mu/index.m3u8
@@ -981,7 +992,17 @@ http://187.245.231.226:8000/play/a0mu/index.m3u8
 #EXTINF:-1 tvg-id="HBO Xtreme HD (Gua4)" tvg-logo="https://i.imgur.com/91tDp6m.png" group-title="Verch" group-title="Pelis Premium",HBO Xtreme HD (Gua4)
 http://190.14.10.19:16000/play/a08k/index.m3u8
 
-#EXTINF:-1 tvg-id="HBO Signature (Mx3)" tvg-logo="https://i.imgur.com/nOD1BMt.jpg" group-title="Verch" group-title="Pelis Premium",HBO Signature (Mx3)
+#EXTINF:-1 tvg-id="HBO Xtreme HD (Col7)" tvg-logo="https://i.imgur.com/91tDp6m.png" group-title="Verch" group-title="Pelis Premium",HBO Xtreme HD (Col7)
+http://191.97.15.251:8000/play/a02u/index.m3u8
+
+#EXTINF:-1 tvg-id="HBO Signature (Col7)" tvg-logo="https://i.imgur.com/nOD1BMt.jpg" group-title="Verch" group-title="Pelis Premium",HBO Signature (Col7)
+http://191.97.15.251:8000/play/a01a/index.m3u8
+
+#EXTINF:-1 tvg-id="HBO Mundi (Col7)" tvg-logo="https://i.imgur.com/Pl2f98K.png" group-title="Verch" group-title="Pelis Premium",HBO Mundi (Col7)
+http://191.97.15.251:8000/play/a01b/index.m3u8
+
+#EXTINF:-1 tvg-id="HBO POP HD (Col7)" tvg-logo="https://i.imgur.com/JeWg4u9.jpg" group-title="Verch" group-title="Pelis Premium",HBO POP HD (Col7)
+http://191.97.15.251:8000/play/a02o/index.m3u8
 
 + Artes & Cultura +
 
