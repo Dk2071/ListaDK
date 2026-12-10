@@ -119,14 +119,20 @@ https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream2/master.m
 #EXTINF:-1 tvg-id="Telemundo NY HD (Usa)" tvg-logo="https://i.imgur.com/GSfz9u2.png" group-title="Verch" group-title="General",Telemundo NY HD (Usa)
 http://38.188.186.47:4000/play/a00o
 
+#EXTINF:-1 tvg-id="Telemundo HD Usa (Ecua1)" tvg-logo="https://i.imgur.com/GSfz9u2.png" group-title="Verch" group-title="General",Telemundo HD Usa (Ecua1)
+http://205.235.6.29:8000/play/a106/index.m3u8
+
 #EXTINF:-1 tvg-id="Telemundo I (Gua4)" tvg-logo="https://i.imgur.com/GSfz9u2.png" group-title="Verch" group-title="General",Telemundo I (Gua4)
 http://190.14.10.19:16000/play/a09a/index.m3u8
 
 #EXTINF:-1 tvg-id="Telemundo I (Hon4)" tvg-logo="https://i.imgur.com/GSfz9u2.png" group-title="Verch" group-title="General",Telemundo I (Hon4)
 http://154.12.107.98:8000/play/a09i
 
-#EXTINF:-1 tvg-id="Telemundo I (Gua0)" tvg-logo="https://i.imgur.com/GSfz9u2.png" group-title="Verch" group-title="General",Telemundo I (Gua0)
+#EXTINF:-1 tvg-id="Telemundo I (Gua0)" tvg-logo="https://i.imgur.com/GSfz9u2.png" group-title="Verch" group-title="General",Telemundo I (Gua8)
 http://179.60.224.196:8000/play/a0eo/index.m3u8
+
+#EXTINF:-1 tvg-id="Telemundo I (Gua8)" tvg-logo="https://i.imgur.com/GSfz9u2.png" group-title="Verch" group-title="General",Telemundo I HD (Gua8)
+http://45.171.64.30:8800/play/a03z
 
 #EXTINF:-1 tvg-id="Telemundo I (Col0)" tvg-logo="https://i.imgur.com/GSfz9u2.png" group-title="Verch" group-title="General",Telemundo I (Col0)
 http://181.78.23.26:45000/play/a01t
@@ -142,6 +148,9 @@ http://181.78.197.59:8000/play/a08x/index.m3u8
 
 #EXTINF:-1 tvg-id="Telemundo I HD (Hon4)" tvg-logo="https://i.imgur.com/GSfz9u2.png" group-title="Verch" group-title="General",Telemundo I HD (Hon4)
 http://154.12.107.98:8000/play/a0ak
+
+#EXTINF:-1 tvg-id="Telemundo I HD (Gua8)" tvg-logo="https://i.imgur.com/GSfz9u2.png" group-title="Verch" group-title="General",Telemundo I HD (Gua8)
+http://45.171.64.30:8800/play/a04t
 
 #EXTINF:-1 tvg-id="Telemundo I HD (Gua0)" tvg-logo="https://i.imgur.com/GSfz9u2.png" group-title="Verch" group-title="General",Telemundo I HD (Gua0)
 http://179.60.224.196:8000/play/a0hq/index.m3u8
@@ -240,6 +249,9 @@ http://190.14.10.19:16000/play/a02w/index.m3u8
 
 #EXTINF:-1 tvg-id="France24 (Per1)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/France24.png" group-title="Verch" group-title="General",France24 (Per1)
 http://181.66.249.246:8000/play/a01w/index.m3u8
+
+#EXTINF:-1 tvg-id="France24 (Ecua1)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/France24.png" group-title="Verch" group-title="General",France24 (Ecua1)
+http://205.235.6.29:8000/play/a0vd/index.m3u8
 
 #EXTINF:-1 tvg-id="DWEspanol.de" tvg-logo="https://i.imgur.com/A1xzjOI.png" group-title="Verch" group-title="General",DW Español HD
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
@@ -610,6 +622,12 @@ http://154.12.107.98:8000/play/a0bv
 #EXTINF:-1 tvg-id="Sony Channel HD (1) (Gua5)" tvg-logo="https://i.imgur.com/Iqo5DgT.png" group-title="Verch" group-title="Entretenimiento",Sony Channel HD (1) (Gua5)
 http://45.228.234.30:16000/play/a01p/index.m3u8
 
+#EXTINF:-1 tvg-id="Sony Channel HD (1) (Per1)" tvg-logo="https://i.imgur.com/Iqo5DgT.png" group-title="Verch" group-title="Entretenimiento",Sony Channel HD (1) (Per1)
+http://181.66.249.246:8000/play/a0fx/index.m3u8
+
+#EXTINF:-1 tvg-id="Sony Movies HD (Per1)" tvg-logo="https://i.imgur.com/nHLTYpL.png" group-title="Verch" group-title="Pelis",Sony Movies HD (Per1)
+http://181.66.249.246:8000/play/a0dj/index.m3u8
+
 #EXTINF:-1 tvg-id="Star Channel (Hon4)" tvg-logo="https://i.imgur.com/FU7WKut.jpg" group-title="Verch" group-title="Entretenimiento",Star Channel (Hon4)
 http://154.12.107.98:8000/play/a07j
 
@@ -618,6 +636,9 @@ http://181.78.23.26:45000/play/a008
 
 #EXTINF:-1 tvg-id="Star Channel HD (Hon4)" tvg-logo="https://i.imgur.com/FU7WKut.jpg" group-title="Verch" group-title="Entretenimiento",Star Channel HD (Hon4)
 http://154.12.107.98:8000/play/a0bt
+
+#EXTINF:-1 tvg-id="Star Channel HD (Per1)" tvg-logo="https://i.imgur.com/FU7WKut.jpg" group-title="Verch" group-title="Entretenimiento",Star Channel HD (Per1)
+http://181.66.249.246:8000/play/a0g6/index.m3u8
 
 #EXTINF:-1 tvg-id="USA Network (1) (Gua1)" tvg-logo="https://i.imgur.com/pVQe0o3.png" group-title="Verch" group-title="Entretenimiento",USA Network (1) (Gua1)
 http://200.115.120.1:8000/play/ca151/index.m3u8
@@ -702,6 +723,9 @@ http://154.12.107.98:8000/play/a0bu
 
 #EXTINF:-1 tvg-id="Warner HD (Gua4)" tvg-logo="https://i.imgur.com/v281jDt.png" group-title="Verch" group-title="Entretenimiento",Warner HD (Gua4)
 http://190.14.10.19:16000/play/a06m/index.m3u8
+
+#EXTINF:-1 tvg-id="Warner HD (Ecua1)" tvg-logo="https://i.imgur.com/v281jDt.png" group-title="Verch" group-title="Entretenimiento",Warner HD (Ecua1)
+http://205.235.6.29:8000/play/a0ys/index.m3u8
 
 + Pelis +
 
@@ -824,6 +848,12 @@ http://181.78.23.26:45000/play/a031
 
 #EXTINF:-1 tvg-id="Space (3) (Col4)" tvg-logo="https://i.imgur.com/15K5toU.png" group-title="Verch" group-title="Pelis",Space (3) (Col4)
 http://190.60.37.154:45000/play/a04o/index.m3u8
+
+#EXTINF:-1 tvg-id="Space (3) (Ecua1)" tvg-logo="https://i.imgur.com/15K5toU.png" group-title="Verch" group-title="Pelis",Space (3) (Ecua1)
+http://205.235.6.29:8000/play/a11p/index.m3u8
+
+#EXTINF:-1 tvg-id="Space (3) (Per1)" tvg-logo="https://i.imgur.com/15K5toU.png" group-title="Verch" group-title="Pelis",Space (3) (Per1)
+http://181.66.249.246:8000/play/a01n/index.m3u8
 
 #EXTINF:-1 tvg-id="Space HD (Guax)" tvg-logo="https://i.imgur.com/15K5toU.png" group-title="Verch" group-title="Pelis",Space HD (Guax)
 
@@ -1075,6 +1105,10 @@ http://200.115.120.1:8000/play/ca61/index.m3u8
 #EXTINF:-1 tvg-id="Sun Channel (Hon4)" tvg-logo="https://i.imgur.com/8pjVpdX.png" group-title="Verch" group-title="Entretenimiento",Sun Channel (Hon4)
 http://154.12.107.98:8000/play/a0ix
 
+#EXTINF:-1 tvg-id="Sun Channel HD (Ecua1)" tvg-logo="https://i.imgur.com/8pjVpdX.png" group-title="Verch" group-title="Entretenimiento",Sun Channel HD (Ecua1)
+http://205.235.6.29:8000/play/a11r/index.m3u8
+
+
 + Deportes +
 
 
@@ -1288,6 +1322,9 @@ http://190.14.10.19:16000/play/a09z/index.m3u8
 #EXTINF:-1 tvg-id="Nación Deportes Premium HD (Gua5)" tvg-logo="https://i.imgur.com/jKhpu6Q.png" group-title="Verch" group-title="Deportes",Nación Deportes Premium HD (Gua5)
 http://45.228.234.30:16000/play/a03p/index.m3u8
 
+#EXTINF:-1 tvg-id="Movistar Deportes (Ecua1)" tvg-logo="https://i.imgur.com/0zDQDhm.png" group-title="Verch" group-title="Deportes",Movistar Deportes (Ecua1)
+http://205.235.6.29:8000/play/a0zd/index.m3u8
+
 #EXTINF:-1 tvg-id="Claro Sports (Mx1)" tvg-logo="https://i.imgur.com/IBix5y6.png" group-title="Verch" group-title="Deportes",Claro Sports (Mx1)
 http://45.171.64.30:2000/play/a053/index.m3u8
 
@@ -1314,6 +1351,9 @@ http://200.115.120.1:8000/play/ca118/index.m3u8
 
 #EXTINF:-1 tvg-id="TNT Sports Premium HD (Gua1)" tvg-logo="https://i.imgur.com/uzjnxzE.png" group-title="Verch" group-title="Deportes",TNT Sports Premium HD (Gua1)
 http://200.115.120.1:8000/play/ca040/index.m3u8
+
+#EXTINF:-1 tvg-id="TNT Sports Premium HD (Ecua1)" tvg-logo="https://i.imgur.com/uzjnxzE.png" group-title="Verch" group-title="Deportes",TNT Sports Premium HD (Ecua1)
+http://205.235.6.29:8000/play/a104/index.m3u8
 
 #EXTINF:-1 tvg-id="TyC Sports (Gua1)" tvg-logo="https://i.imgur.com/yY5hkSv.jpg" group-title="Verch" group-title="Deportes",TyC Sports (Gua1)
 http://200.115.120.1:8000/play/ca043/index.m3u8
@@ -1654,4 +1694,5 @@ https://faststudios-womensnetwork-tcl.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 group-title="TDT" group-title="ENG", Cops .CA -TCL
 https://langleyproductions-cops-2-ca.tcl.wurl.tv/playlist.m3u8
+
 
